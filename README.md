@@ -18,7 +18,7 @@ Maintained by [AnyProxy](https://anyproxy.site), which is also listed here. Entr
 
 Results in brackets are from the [November 2026 test](https://anyproxy.site/free-web-proxy-test/): 10 sites, 5 behind Cloudflare's bot check, 40 seconds each.
 
-- [AnyProxy](https://anyproxy.site) - Free web proxy with its own rewriting engine; completes Cloudflare's browser check on your behalf. Free regions Singapore, Frankfurt, Virginia; Pro adds Tokyo and Los Angeles. Extension for Chrome and Edge. Public [status page](https://status.anyproxy.site) with live region uptime, per-site checks and a changelog. (9/10)
+- [AnyProxy](https://anyproxy.site) - Free web proxy with its own rewriting engine; opens Cloudflare-protected sites that other free proxies stop at. Free regions Singapore, Frankfurt, Virginia; Pro adds Tokyo and Los Angeles. Extension for Chrome and Edge. Public [status page](https://status.anyproxy.site) with live region uptime, per-site checks and a changelog. (9/10)
 - [CroxyProxy](https://www.croxyproxy.com) - Long-running free web proxy with video support; ad-supported. Shares an engine with BlockAway and Proxyium. (3/10)
 - [BlockAway](https://www.blockaway.net) - Free web proxy with European and American servers; ad-supported, premium tier available. (3/10)
 - [Proxyium](https://proxyium.com) - Free web proxy with a simple interface. (3/10)
